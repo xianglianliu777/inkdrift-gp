@@ -1,3 +1,9 @@
+[![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/xianglianliu777/inkdrift-gp/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/xianglianliu777/inkdrift-gp/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+
+Entered in the make.fun bounty: https://make.fun/bounty/best-kart-racer-game-20261222-1600
+
 # INKDRIFT GP 《墨迹卡丁》
 
 **WRITE. STEAL. BOOST.**
