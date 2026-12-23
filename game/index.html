@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>墨迹卡丁 · INKDRIFT GP</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:100%; height:100%; background:#2a241c; overflow:hidden;
+    font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+  #wrap { position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+    background:radial-gradient(ellipse at 50% 30%, #57452e 0%, #2a241c 70%); }
+  canvas { width:min(100vw, calc(100vh * 16 / 9)); height:min(100vh, calc(100vw * 9 / 16));
+    display:block; box-shadow:0 20px 80px rgba(0,0,0,.65); border-radius:6px; background:#f3ead6; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="960" height="540"></canvas></div>
+<!-- Classic scripts sharing one global scope, loaded in dependency order.
+     No libraries, no network requests: everything is drawn and synthesized in code. -->
+<script src="js/core.js"></script>
+<script src="js/ink-lines.js"></script>
+<script src="js/seal-steal.js"></script>
+<script src="js/campaign-nodes.js"></script>
+<script src="js/rivals.js"></script>
+<script src="js/audio-input.js"></script>
+<script src="js/update.js"></script>
+<script src="js/render.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
